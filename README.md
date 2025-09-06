@@ -44,6 +44,6 @@ Typical options could include (adjust depending on your implementation):
 
 ____________________________________________________________________________________________________________________________________________
 
-License This project is licensed under the MIT License. You are free to use, modify, and distribute it with proper attribution to the author
+License This project is licensed under the Apache-2.0 license. You are free to use, modify, and distribute it with proper attribution to the author
 
 ____________________________________________________________________________________________________________________________________________
